@@ -1,0 +1,85 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Redressed&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Wellfleet&display=swap');
+
+header{
+    z-index: 1000;
+}
+.navs{
+    background-color: rgba(0, 0, 0, 0.5);
+    font-family: Wellfleet;
+    box-shadow: (255, 255, 255, 0.60);
+    
+}
+.navs .nav-link{
+    border-bottom: 2px solid transparent;
+    transition: padding-bottom 0.4s ease-in-out, border-color 0.3s ease ;
+}
+.navs .nav-link:hover,
+.navs .nav-link:active{
+    border-bottom: 20px;
+    border-bottom-color: #60A692;
+
+}
+.btn-order{
+    color: #60A692; 
+    border-color: #60A692;
+    transition: 0.5;
+}
+.btn-order:hover,
+.btn-order:active{
+    background-color: #60A692;
+    color: white;
+}
+.Oswald{
+    font-family: Oswald
+}
+.Wellfleet{
+    font-family: Wellfleet;
+}
+.Redressed{
+    font-family: Redressed;
+    font-weight: 100;
+    color: white;
+}
+.banner{
+
+    background-image: url('./img/pexels-life-of-pix-67468.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* opacity: 0.9; */
+    background-position: center;
+    height: 80vh;
+    margin: auto;
+    font-weight: 400;
+    color: white;
+}
+/* nav link */
+.saveurs{
+    
+    background-image: url('./img/aaf3aa4e15769c860aff8b2a22edfc78.png');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* opacity: 0.9; */
+    background-position: center;
+    /* height: 80vh; */
+    margin: auto;
+    font-weight: 400;
+    color: white;
+}
+.image{
+    height: 40vh;
+    width: 100%;
+    background-size: cover;
+    
+}
+.formulaire{
+
+background-image: url('./img/pexels-life-of-pix-67468.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
